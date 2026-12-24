@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#012348"/>
+      <stop offset="100%" stop-color="#1F6BCB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="24" fill="url(#bg)"/>
+  <rect x="32" y="32" width="736" height="356" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+  <text x="56" y="84" fill="#FCB900" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">IICRC S500 CERTIFIED MITIGATION PROCESS • BOISE, ID</text>
+  <text x="56" y="120" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="28" font-weight="800">4-Stage Water Damage Restoration &amp; Drying</text>
+
+  <rect x="56" y="155" width="160" height="190" rx="14" fill="#FFFFFF"/>
+  <circle cx="90" cy="192" r="18" fill="#E8F1FD"/>
+  <text x="84" y="198" fill="#1F6BCB" font-family="Arial, sans-serif" font-size="15" font-weight="800">1</text>
+  <text x="72" y="236" fill="#012348" font-family="Arial, sans-serif" font-size="14" font-weight="800">Thermal Scan</text>
+  <text x="72" y="260" fill="#475569" font-family="Arial, sans-serif" font-size="11">Infrared moisture</text>
+  <text x="72" y="276" fill="#475569" font-family="Arial, sans-serif" font-size="11">mapping behind</text>
+  <text x="72" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="11">walls &amp; floors</text>
+
+  <rect x="234" y="155" width="160" height="190" rx="14" fill="#FFFFFF"/>
+  <circle cx="268" cy="192" r="18" fill="#FFF7ED"/>
+  <text x="262" y="198" fill="#FF6900" font-family="Arial, sans-serif" font-size="15" font-weight="800">2</text>
+  <text x="250" y="236" fill="#012348" font-family="Arial, sans-serif" font-size="14" font-weight="800">Water Removal</text>
+  <text x="250" y="260" fill="#475569" font-family="Arial, sans-serif" font-size="11">Truck-mounted</text>
+  <text x="250" y="276" fill="#475569" font-family="Arial, sans-serif" font-size="11">extraction from</text>
+  <text x="250" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="11">carpet &amp; wood</text>
+
+  <rect x="412" y="155" width="160" height="190" rx="14" fill="#FFFFFF"/>
+  <circle cx="446" cy="192" r="18" fill="#ECFDF5"/>
+  <text x="440" y="198" fill="#059669" font-family="Arial, sans-serif" font-size="15" font-weight="800">3</text>
+  <text x="428" y="236" fill="#012348" font-family="Arial, sans-serif" font-size="14" font-weight="800">LGR Drying</text>
+  <text x="428" y="260" fill="#475569" font-family="Arial, sans-serif" font-size="11">Commercial air</text>
+  <text x="428" y="276" fill="#475569" font-family="Arial, sans-serif" font-size="11">movers &amp; mold</text>
+  <text x="428" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="11">prevention</text>
+
+  <rect x="590" y="155" width="160" height="190" rx="14" fill="#FFFFFF"/>
+  <circle cx="624" cy="192" r="18" fill="#FEF3C7"/>
+  <text x="618" y="198" fill="#D97706" font-family="Arial, sans-serif" font-size="15" font-weight="800">4</text>
+  <text x="606" y="236" fill="#012348" font-family="Arial, sans-serif" font-size="14" font-weight="800">Insurance Docs</text>
+  <text x="606" y="260" fill="#475569" font-family="Arial, sans-serif" font-size="11">Xactimate logs</text>
+  <text x="606" y="276" fill="#475569" font-family="Arial, sans-serif" font-size="11">&amp; direct adjuster</text>
+  <text x="606" y="292" fill="#475569" font-family="Arial, sans-serif" font-size="11">claim support</text>
+</svg>

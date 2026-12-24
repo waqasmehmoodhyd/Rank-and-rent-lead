@@ -1,0 +1,297 @@
+export interface BlogPost {
+  slug: string;
+  title: string;
+  excerpt: string;
+  publishedAt: string;
+  readTime: string;
+  targetKeyword: string;
+  relatedServiceSlug: string;
+  sections: { heading: string; body: string }[];
+}
+
+export const blogPosts: BlogPost[] = [
+  {
+    slug: "water-damage-restoration-cost-boise-id",
+    title: "Water Damage Restoration Cost in Boise, ID (2026 Price Guide)",
+    excerpt:
+      "Breakdown of average water extraction, structural drying, and mold prevention costs across Boise & the Treasure Valley—plus what Idaho homeowners insurance covers.",
+    publishedAt: "2026-12-01",
+    readTime: "5 min read",
+    targetKeyword: "water damage restoration cost Boise ID",
+    relatedServiceSlug: "emergency-water-extraction",
+    sections: [
+      {
+        heading: "Average Boise Restoration Costs by Damage Category",
+        body: "For a clean-water pipe leak affecting one room (Category 1), Boise homeowners typically see totals between $1,200 and $2,800. Gray-water appliance overflows (Category 2) average $2,800 to $5,500, while sewage backups (Category 3) requiring containment and sanitization range from $4,500 to $9,500+.",
+      },
+      {
+        heading: "Why Fast Extraction Saves Treasure Valley Hardwood & Drywall",
+        body: "Even in Idaho's semi-arid climate, standing water wicks rapidly into drywall, baseboards, and crawlspace insulation. Extracting water within the first few hours often saves cabinets and hardwood flooring—preventing expensive tear-outs.",
+      },
+      {
+        heading: "Direct Insurance Billing in Idaho",
+        body: "Most sudden and accidental water losses (frozen burst pipes, failed water heaters, appliance ruptures) are covered under standard Idaho homeowners policies minus your deductible. Always request Xactimate line-item documentation and daily moisture logs.",
+      },
+    ],
+  },
+  {
+    slug: "does-idaho-homeowners-insurance-cover-burst-pipes",
+    title: "Does Idaho Homeowners Insurance Cover Burst Pipes & Freeze Damage?",
+    excerpt:
+      "What Boise homeowners need to document immediately after a winter pipe burst so adjusters approve your emergency extraction and drying claim.",
+    publishedAt: "2026-12-05",
+    readTime: "4 min read",
+    targetKeyword: "does homeowners insurance cover burst pipes Idaho",
+    relatedServiceSlug: "burst-pipe-flood-cleanup",
+    sections: [
+      {
+        heading: "Sudden Freeze Rupture vs. Gradual Neglect",
+        body: "Insurance carriers distinguish sharply between a sudden winter pipe rupture (typically covered) and a slow leak ignored for months (often denied). Taking timestamped photos and shutting off your main valve immediately protects your claim.",
+      },
+      {
+        heading: "4 Steps to Protect Your Claim Before Cleanup Starts",
+        body: "1) Photograph standing water and the broken fitting before moving furniture. 2) Shut off the main water supply. 3) Keep damaged sections of pipe for the adjuster. 4) Work with a certified restoration team that logs daily psychrometric drying readings.",
+      },
+    ],
+  },
+  {
+    slug: "how-fast-does-mold-grow-after-flooding-boise",
+    title: "How Fast Does Mold Grow After a Leak in Boise Homes?",
+    excerpt:
+      "Why Idaho's dry air doesn't stop hidden mold inside walls or crawlspaces—and how commercial LGR dehumidifiers dry framing safely.",
+    publishedAt: "2026-12-10",
+    readTime: "4 min read",
+    targetKeyword: "mold growth after water damage Boise",
+    relatedServiceSlug: "mold-remediation-prevention",
+    sections: [
+      {
+        heading: "The 24–48 Hour Hidden Moisture Window",
+        body: "While Boise's outdoor air is dry, moisture trapped behind paper-faced drywall, under vinyl plank flooring, or inside enclosed crawlspaces creates a micro-climate where mold can begin colonizing within 24 to 48 hours.",
+      },
+      {
+        heading: "Why Household Fans Aren't Enough",
+        body: "Box fans push surface air around without pulling moisture out of wall cavities or subfloors. Commercial LGR dehumidifiers and thermal moisture meters verify that framing reaches safe dry-standard targets.",
+      },
+    ],
+  },
+  {
+    slug: "boise-basement-crawlspace-spring-snowmelt-flooding",
+    title: "Boise Basement & Crawlspace Flooding: Spring Snowmelt & Seepage Guide",
+    excerpt:
+      "How Treasure Valley snowmelt, Boise River runoff, and irrigation leaks flood crawlspaces—and how vapor barriers and LGR drying protect your foundation.",
+    publishedAt: "2026-12-14",
+    readTime: "4 min read",
+    targetKeyword: "crawlspace water removal Boise ID",
+    relatedServiceSlug: "basement-crawlspace-water-removal",
+    sections: [
+      {
+        heading: "Why Treasure Valley Crawlspaces Trap Hidden Water",
+        body: "Spring runoff from the Boise Mountains and seasonal irrigation surges raise groundwater levels across Garden City, Eagle, Boise Bench, and Middleton. Unsealed crawlspaces trap standing water beneath wet fiberglass insulation.",
+      },
+      {
+        heading: "Why Vapor Barrier & Insulation Replacement Matters",
+        body: "Leaving damp insulation against floor joists invites wood rot and musty indoor air. Proper mitigation extracts standing water, strips soaked insulation, treats joists, and installs a clean vapor barrier.",
+      },
+    ],
+  },
+  {
+    slug: "choosing-your-own-water-damage-contractor-idaho",
+    title: "Idaho Homeowner Rights: Do You Have to Use Your Insurer's Preferred Vendor?",
+    excerpt:
+      "Know your legal right in Boise to choose an independent local restoration specialist instead of your insurance carrier's preferred vendor list.",
+    publishedAt: "2026-12-18",
+    readTime: "3 min read",
+    targetKeyword: "independent water damage contractor Boise Idaho",
+    relatedServiceSlug: "hardwood-floor-water-damage",
+    sections: [
+      {
+        heading: "You Have the Legal Right to Choose Your Own Contractor",
+        body: "When filing a water damage claim in Idaho, your insurance adjuster may suggest a 'preferred vendor.' However, homeowners have the legal right to choose any licensed, independent restoration contractor—one who works for your property's full recovery, not the insurer's cost-cutting targets.",
+      },
+      {
+        heading: "How Independent Specialists Protect Your Payout",
+        body: "Independent Treasure Valley pros use industry-standard Xactimate line-item pricing, thermal imaging, and daily psychrometric logs so hidden moisture behind hardwood or drywall isn't skipped.",
+      },
+    ],
+  },
+  {
+    slug: "leaking-ceiling-water-damage-boise-guide",
+    title: "Leaking Ceiling in Boise? How to Stop Water Damage Before Drywall Collapses",
+    excerpt:
+      "Step-by-step emergency actions for a leaking ceiling from roof snowmelt, upstairs plumbing, or AC condensate in Boise, ID—plus ceiling water damage repair options.",
+    publishedAt: "2026-12-18",
+    readTime: "4 min read",
+    targetKeyword: "leaking ceiling water damage boise",
+    relatedServiceSlug: "emergency-water-extraction",
+    sections: [
+      {
+        heading: "Immediate Safety Steps for a Leaking Ceiling",
+        body: "If your ceiling is sagging or dripping, place a bucket underneath, turn off electricity to overhead lights/fans at the breaker, and relieve trapped water carefully only if safe. Avoid standing directly under bulging wet drywall.",
+      },
+      {
+        heading: "Finding the Hidden Source Above Drywall",
+        body: "Common Boise ceiling leak culprits include ice-dam roof leaks, upstairs bathroom supply lines, and attic HVAC drain pans. Matched specialists use infrared thermal cameras to trace water travel across joists without unnecessary tear-outs.",
+      },
+    ],
+  },
+  {
+    slug: "dishwasher-leaking-hardwood-floor-boise",
+    title: "Dishwasher Leaking on Kitchen Floors? Save Your Boise Hardwood & Cabinets",
+    excerpt:
+      "What to do when a leaking dishwasher or supply line floods your kitchen—and how rescue mats dry subfloors before cabinets swell.",
+    publishedAt: "2026-12-18",
+    readTime: "4 min read",
+    targetKeyword: "dishwasher leaking water damage",
+    relatedServiceSlug: "hardwood-floor-water-damage",
+    sections: [
+      {
+        heading: "Why Kitchen Appliance Leaks Cause Hidden Subfloor Damage",
+        body: "A leaking dishwasher often runs unnoticed beneath toe-kicks and hardwood planks for cycles before water appears. Shut off the under-sink angle stop valve immediately and cut power to the unit.",
+      },
+      {
+        heading: "Drying Kitchen Cabinets & Hardwood Without Full Replacement",
+        body: "Specialized cavity-drying blowers and hardwood floor rescue mats pull trapped moisture out from under oak or engineered planks, often saving custom Boise kitchen cabinetry.",
+      },
+    ],
+  },
+  {
+    slug: "water-pipe-burst-emergency-boise-id",
+    title: "Water Pipe Burst in Boise? 5 Critical Steps Before Mitigation Arrives",
+    excerpt:
+      "Exact shutoff, photo documentation, and water removal steps when a frozen or pressurized water pipe bursts in Boise or Meridian.",
+    publishedAt: "2026-12-19",
+    readTime: "4 min read",
+    targetKeyword: "water pipe burst boise",
+    relatedServiceSlug: "burst-pipe-flood-cleanup",
+    sections: [
+      {
+        heading: "Shut Off Main Water & Protect Your Home",
+        body: "Every minute a burst pipe sprays can dump 10+ gallons into walls and crawlspaces. Locate your main shutoff valve, open cold faucets to relieve line pressure, and move rugs or electronics off wet floors.",
+      },
+      {
+        heading: "Why Professional Water Mitigation Beats Shop Vacs",
+        body: "Even after surface water is vacuumed, water inside wall cavities and subfloor seams stays saturated. Commercial air movers and LGR dehumidifiers bring framing back to safe dry standards.",
+      },
+    ],
+  },
+  {
+    slug: "water-damage-mold-vs-shower-mold-boise",
+    title: "Water Damage Mold vs. Surface Shower Mold: When Boise Homes Need Remediation",
+    excerpt:
+      "Learn the difference between routine shower mildew and structural water damage mold behind drywall—and how HEPA containment keeps indoor air safe.",
+    publishedAt: "2026-12-19",
+    readTime: "5 min read",
+    targetKeyword: "water damage mold removal boise",
+    relatedServiceSlug: "mold-remediation-prevention",
+    sections: [
+      {
+        heading: "Surface Shower Mold vs. Structural Water Damage Mold",
+        body: "Small patches of surface mildew on bathroom tile caulk can often be cleaned with proper ventilation. However, musty odors, bubbling paint, or dark spotting along baseboards indicate structural water damage mold growing inside wall cavities.",
+      },
+      {
+        heading: "EPA-Aligned Containment & Safe Mold Removal",
+        body: "Never dry-scrape suspected structural mold—this releases spores into your HVAC system. Certified Treasure Valley pros use negative-air HEPA scrubbers, poly containment, and moisture-source correction.",
+      },
+    ],
+  },
+  {
+    slug: "hidden-water-damage-behind-walls-boise",
+    title: "Hidden Water Damage Behind Walls: 6 Warning Signs for Boise Homeowners",
+    excerpt:
+      "Learn how to spot peeling paint, unexplained Boise water bill spikes, and sagging drywall before hidden leaks cause structural rot or mold.",
+    publishedAt: "2026-12-20",
+    readTime: "4 min read",
+    targetKeyword: "hidden water damage behind walls boise",
+    relatedServiceSlug: "emergency-water-extraction",
+    sections: [
+      {
+        heading: "6 Early Warning Signs of Hidden Moisture",
+        body: "Watch for musty odors near baseboards, bubbling or peeling paint, warped laminate/hardwood planks, faint yellow ceiling rings, unexplained spikes in your Boise water bill, and soft spots in drywall.",
+      },
+      {
+        heading: "How Thermal Imaging Finds Hidden Leaks Without Tearing Walls",
+        body: "Certified Treasure Valley specialists use infrared cameras and pinless moisture meters to map dampness inside wall cavities and behind kitchen cabinets without unnecessary demolition.",
+      },
+    ],
+  },
+  {
+    slug: "is-it-safe-to-stay-home-water-damage-boise",
+    title: "Is It Safe to Stay in Your Home During Water Damage Restoration?",
+    excerpt:
+      "Electrical hazards, Category 3 sewage contamination, and mold spore risks—when Boise homeowners can stay on-site vs. when temporary relocation is safer.",
+    publishedAt: "2026-12-21",
+    readTime: "4 min read",
+    targetKeyword: "is it safe to stay in house with water damage",
+    relatedServiceSlug: "sewage-backup-cleanup",
+    sections: [
+      {
+        heading: "When It Is Generally Safe to Stay Home",
+        body: "For minor Category 1 clean-water pipe leaks isolated to one room—with electrical panels dry and no structural sagging—most Boise families can stay in unaffected rooms while air movers run.",
+      },
+      {
+        heading: "When You Should Temporarily Relocate",
+        body: "If water involves Category 3 sewage, reaches electrical outlets, weakens ceilings, or triggers active mold containment, staying elsewhere is safer. Most Idaho homeowners policies include Additional Living Expenses (ALE) coverage for hotel stays.",
+      },
+    ],
+  },
+  {
+    slug: "treasure-valley-winter-frozen-pipe-checklist",
+    title: "Treasure Valley Winterization Checklist: Stop Frozen Pipes in Boise",
+    excerpt:
+      "Essential pre-freeze steps for Boise, Meridian, Eagle & Star homes—from disconnecting exterior hoses to insulating crawlspace vents.",
+    publishedAt: "2026-12-22",
+    readTime: "5 min read",
+    targetKeyword: "prevent frozen pipes boise idaho",
+    relatedServiceSlug: "burst-pipe-flood-cleanup",
+    sections: [
+      {
+        heading: "5 Pre-Freeze Steps Before Idaho Cold Snaps Hit",
+        body: "1) Disconnect and drain all exterior garden hoses before November freezes. 2) Insulate crawlspace foundation vents and exposed garage pipes. 3) Keep indoor heat at 55°F+ even while traveling. 4) Open under-sink cabinet doors on exterior walls during sub-zero nights. 5) Label your main water shutoff valve clearly.",
+      },
+      {
+        heading: "What to Do If a Pipe Freezes Anyway",
+        body: "Never use an open flame to thaw pipes. Shut off the main water valve immediately if you hear rushing water behind a wall, document damage with photos, and request rapid local water mitigation.",
+      },
+    ],
+  },
+  {
+    slug: "black-mold-vs-mildew-boise-homeowners-guide",
+    title: "Black Mold vs. Mildew: How to Tell the Difference in Boise Homes",
+    excerpt:
+      "Compare surface mildew vs. structural black mold after water leaks—appearance, health risks, and when professional mold remediation is required.",
+    publishedAt: "2026-12-23",
+    readTime: "4 min read",
+    targetKeyword: "black mold vs mildew",
+    relatedServiceSlug: "mold-remediation-prevention",
+    sections: [
+      {
+        heading: "Key Visual & Odor Differences: Mildew vs. Black Mold",
+        body: "Mildew grows flat and powdery (white, gray, or light yellow) on surface shower tile or damp fabrics and wipes away easily. Structural mold appears fuzzy or slimy (dark green or black), penetrates porous drywall/wood, and emits a strong earthy odor.",
+      },
+      {
+        heading: "Why Bleach & Vinegar Don't Fix Structural Water Damage Mold",
+        body: "Surface sprays cannot reach mold roots embedded inside wet drywall or crawlspace joists. Professional HEPA containment and commercial drying eliminate both the spores and the moisture feeding them.",
+      },
+    ],
+  },
+  {
+    slug: "sewer-backup-cleanup-safety-boise-id",
+    title: "Sewer Backup Cleaning Services in Boise: Category 3 Safety & Insurance",
+    excerpt:
+      "Why sewage backups require certified biohazard containment, hospital-grade disinfection, and proper Idaho insurance endorsement documentation.",
+    publishedAt: "2026-12-24",
+    readTime: "4 min read",
+    targetKeyword: "sewer backup cleaning services boise",
+    relatedServiceSlug: "sewage-backup-cleanup",
+    sections: [
+      {
+        heading: "Why Category 3 Sewage Requires Professional Containment",
+        body: "Raw sewage carries bacteria, viruses, and pathogens that contaminate carpet, pad, baseboards, and porous drywall. DIY mopping spreads aerosolized contaminants through HVAC ducts.",
+      },
+      {
+        heading: "Checking Your Idaho Water & Sewer Backup Endorsement",
+        body: "Standard policies often require a specific Water/Sewer Backup endorsement. Matched Boise restoration pros document Category 3 sanitation steps and disposal logs clearly for your adjuster.",
+      },
+    ],
+  },
+];

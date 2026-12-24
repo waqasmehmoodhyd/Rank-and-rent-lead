@@ -1,0 +1,28 @@
+[
+  {
+    "id": "BYR-PRIMARY-01",
+    "companyName": "Tulsa Pro Restoration LLC",
+    "contactName": "Mike Reynolds",
+    "email": "mike@tulsaprorestoration.example.com",
+    "phone": "(918) 555-0199",
+    "webhookUrl": "",
+    "niches": [
+      "Water Damage Restoration",
+      "Emergency Water Extraction",
+      "Burst Pipe & Freeze Cleanup",
+      "Sewage Backup & Biohazard Cleanup",
+      "Mold Remediation & Drying"
+    ],
+    "targetZips": [
+      "*"
+    ],
+    "pricePerLeadUsd": 125,
+    "monthlyRentUsd": 1500,
+    "billingModel": "pay_per_lead",
+    "maxMonthlyLeads": 40,
+    "leadsAssignedThisMonth": 5,
+    "priority": 1,
+    "status": "active",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  }
+]
