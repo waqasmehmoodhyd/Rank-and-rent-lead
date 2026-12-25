@@ -42,7 +42,7 @@ export default function AdminLeadsPage() {
   const [phone, setPhone] = useState("");
   const [webhookUrl, setWebhookUrl] = useState("");
   const [targetZips, setTargetZips] = useState("*");
-  const [pricePerLeadUsd, setPricePerLeadUsd] = useState("125");
+  const [pricePerLeadUsd, setPricePerLeadUsd] = useState("75");
   const [maxMonthlyLeads, setMaxMonthlyLeads] = useState("30");
   const [priority, setPriority] = useState("1");
 

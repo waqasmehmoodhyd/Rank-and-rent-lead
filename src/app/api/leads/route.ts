@@ -140,8 +140,8 @@ export async function POST(req: NextRequest) {
       estimatedValueUsd: matchedBuyer
         ? matchedBuyer.pricePerLeadUsd
         : urgency === "emergency_now"
-        ? 125
-        : 75,
+        ? 75
+        : 55,
       consent: {
         pageUrl: body.pageUrl || `https://${siteConfig.brand.domain}/`,
         ipAddress,
