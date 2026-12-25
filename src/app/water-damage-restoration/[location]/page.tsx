@@ -271,6 +271,42 @@ export default async function LocationServicePage({
                 </ul>
               </section>
 
+              {/* Hyper-Local Treasure Valley Homeowner Solutions (Reddit / Forum Insights) */}
+              <section className="rounded-3xl border border-amber-200 bg-amber-50/40 p-6">
+                <h2 className="text-xl font-extrabold text-[#012348]">
+                  Common {loc.city} Water &amp; Moisture Challenges (Local Homeowner Guide)
+                </h2>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  Generic national checklists miss how Treasure Valley infrastructure and climate affect {loc.city} homes. Matched local specialists address these specific {loc.region} issues:
+                </p>
+                <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <div className="rounded-2xl border border-amber-100 bg-white p-4">
+                    <h3 className="text-xs font-extrabold text-[#012348]">
+                      April–October Canal &amp; Irrigation Water Table
+                    </h3>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                      When Treasure Valley canals (Ridenbaugh, New York Canal &amp; laterals) run spring through fall, groundwater rises and pushes water on top of standard 6-mil crawlspace plastic—requiring proper sump drainage and LGR drying.
+                    </p>
+                  </div>
+                  <div className="rounded-2xl border border-amber-100 bg-white p-4">
+                    <h3 className="text-xs font-extrabold text-[#012348]">
+                      Sprinkler Blowout &amp; Hard-Water Valve Issues
+                    </h3>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                      Missed October/November sprinkler blowouts crack backflow manifolds near foundations, and Idaho&apos;s hard water can seize main shutoff valves during winter freeze bursts.
+                    </p>
+                  </div>
+                  <div className="rounded-2xl border border-amber-100 bg-white p-4 sm:col-span-2">
+                    <h3 className="text-xs font-extrabold text-[#012348]">
+                      Non-Invasive Thermal Proof Before Any Drywall Tear-Out
+                    </h3>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                      Homeowners worry about aggressive tear-outs or adjusters denying &ldquo;slow leak&rdquo; claims. Vetted {loc.city} specialists document exact thermal moisture readings and photos upfront before recommending demolition.
+                    </p>
+                  </div>
+                </div>
+              </section>
+
               {/* Location-Specific FAQs */}
               <section>
                 <h2 className="mb-3 text-xl font-extrabold text-[#012348]">

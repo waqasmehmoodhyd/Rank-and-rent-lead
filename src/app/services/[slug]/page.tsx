@@ -144,6 +144,15 @@ export default async function ServiceDetailPage({
                 </ul>
               </div>
 
+              <div className="rounded-3xl border border-amber-200 bg-amber-50/40 p-6">
+                <h2 className="text-lg font-extrabold text-[#012348]">
+                  Homeowner Protection: No Unnecessary Tear-Out
+                </h2>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  In Treasure Valley communities—where April–October canal groundwater, sprinkler blowout cracks, and winter freeze bursts are common—matched specialists take non-invasive thermal moisture readings and clear photo documentation before removing any drywall or flooring, protecting both your home and your Idaho insurance claim.
+                </p>
+              </div>
+
               <div>
                 <h2 className="mb-3 text-xl font-extrabold text-[#012348]">
                   {service.title} FAQs ({siteConfig.location.city}, {siteConfig.location.state})
