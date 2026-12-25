@@ -5,12 +5,12 @@ import {
   updateBuyer,
 } from "./buyers-store";
 import type { LeadRecord } from "./leads-store";
-import { sendBuyerEmailAlert } from "./notifier";
+import {
+  isEmailConfigured,
+  sendBuyerEmailAlert,
+  sendOperatorLeadAlert,
+} from "./notifier";
 
-/**
- * Matches an incoming lead to the highest-priority active Buyer
- * who covers the requested niche + ZIP code and has remaining capacity.
- */
 export async function findMatchingBuyer(input: {
   niche: string;
   serviceRequested: string;
@@ -37,19 +37,34 @@ export async function findMatchingBuyer(input: {
   return eligible[0] || null;
 }
 
-/**
- * Dispatches a lead to the matched Buyer (Webhook + Email if configured,
- * otherwise queues in the Buyer's internal portal) and increments buyer usage.
- */
 export async function dispatchLeadToBuyer(
   lead: LeadRecord,
-  buyer: BuyerRecord
-): Promise<{ delivered: boolean; statusCode?: number }> {
+  buyer: BuyerRecord | null
+): Promise<{ delivered: boolean }> {
+  let anyExternalSent = false;
+
+  // 1. Always notify operator inbox (contact@dryboise.com) when email is configured
+  if (isEmailConfigured()) {
+    const opRes = await sendOperatorLeadAlert(lead);
+    await addDispatchLog({
+      leadId: lead.id,
+      buyerId: "OPERATOR",
+      buyerName: process.env.ADMIN_NOTIFY_EMAIL?.trim() || "contact@dryboise.com",
+      method: "email",
+      deliveryStatus: opRes.sent ? "delivered" : "failed",
+      responseCode: opRes.statusCode,
+    });
+    if (opRes.sent) anyExternalSent = true;
+  }
+
+  if (!buyer) {
+    return { delivered: anyExternalSent };
+  }
+
   await updateBuyer(buyer.id, {
     leadsAssignedThisMonth: buyer.leadsAssignedThisMonth + 1,
   });
 
-  let anyExternalSent = false;
   const targetWebhook = buyer.webhookUrl?.trim() || process.env.LEAD_WEBHOOK_URL?.trim();
 
   if (targetWebhook) {
@@ -75,7 +90,7 @@ export async function dispatchLeadToBuyer(
         deliveryStatus: res.ok ? "delivered" : "failed",
         responseCode: res.status,
       });
-      anyExternalSent = res.ok;
+      if (res.ok) anyExternalSent = true;
     } catch {
       await addDispatchLog({
         leadId: lead.id,
@@ -87,7 +102,7 @@ export async function dispatchLeadToBuyer(
     }
   }
 
-  if (process.env.RESEND_API_KEY?.trim() && buyer.email) {
+  if (isEmailConfigured() && buyer.email && !buyer.email.endsWith(".example.com")) {
     const emailRes = await sendBuyerEmailAlert(lead, buyer);
     await addDispatchLog({
       leadId: lead.id,
@@ -100,7 +115,7 @@ export async function dispatchLeadToBuyer(
     if (emailRes.sent) anyExternalSent = true;
   }
 
-  if (!targetWebhook && !process.env.RESEND_API_KEY?.trim()) {
+  if (!targetWebhook && !isEmailConfigured()) {
     await addDispatchLog({
       leadId: lead.id,
       buyerId: buyer.id,

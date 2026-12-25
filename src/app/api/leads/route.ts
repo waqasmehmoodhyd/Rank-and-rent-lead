@@ -151,7 +151,7 @@ export async function POST(req: NextRequest) {
       },
     });
 
-    if (matchedBuyer && !duplicate) {
+    if (!duplicate) {
       await dispatchLeadToBuyer(lead, matchedBuyer);
     }
 

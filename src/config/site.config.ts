@@ -61,7 +61,7 @@ export const siteConfig: SiteConfig = {
     domain: "dryboise.com",
     phoneDisplay: "(208) 555-0194",
     phoneE164: "+12085550194",
-    email: "dispatch@dryboise.com",
+    email: "contact@dryboise.com",
     responseTime: "45 Minutes or Less",
     trustBadge: "IICRC Certified Standards • Licensed & Insured • Direct Insurance Docs",
     yearsLocalExperience: "Serving Boise & the Treasure Valley",
