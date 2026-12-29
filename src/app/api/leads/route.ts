@@ -5,12 +5,17 @@ import { getAllBuyers } from "@/lib/buyers-store";
 import { dispatchLeadToBuyer, findMatchingBuyer } from "@/lib/lead-router";
 import {
   calculateLeadScore,
+  deleteLead,
   getAllLeads,
   LeadStatus,
   reassignLeadBuyer,
   saveLead,
   updateLeadStatus,
 } from "@/lib/leads-store";
+import {
+  createOrUpdateConversationFromLead,
+  deleteConversationByLeadId,
+} from "@/lib/conversations-store";
 
 // Simple in-memory IP rate limiter: max 5 submissions per 10 minutes
 const rateLimitMap = new Map<string, number[]>();
@@ -152,6 +157,7 @@ export async function POST(req: NextRequest) {
     });
 
     if (!duplicate) {
+      await createOrUpdateConversationFromLead(lead);
       await dispatchLeadToBuyer(lead, matchedBuyer);
     }
 
@@ -217,4 +223,20 @@ export async function PATCH(req: NextRequest) {
   } catch {
     return NextResponse.json({ ok: false, error: "Invalid update request" }, { status: 400 });
   }
+}
+
+export async function DELETE(req: NextRequest) {
+  if (!isAdminRequest(req)) {
+    return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
+  }
+  const { searchParams } = new URL(req.url);
+  const id = searchParams.get("id");
+  if (!id) {
+    return NextResponse.json({ ok: false, error: "Missing lead id" }, { status: 400 });
+  }
+  const deleted = await deleteLead(id);
+  if (deleted) {
+    await deleteConversationByLeadId(id);
+  }
+  return NextResponse.json({ ok: deleted });
 }

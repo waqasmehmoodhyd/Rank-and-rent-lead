@@ -132,3 +132,11 @@ export async function reassignLeadBuyer(
   await fs.writeFile(LEADS_FILE, JSON.stringify(existing, null, 2), "utf-8");
   return existing[idx];
 }
+
+export async function deleteLead(id: string): Promise<boolean> {
+  const existing = await getAllLeads();
+  const filtered = existing.filter((l) => l.id !== id);
+  if (filtered.length === existing.length) return false;
+  await fs.writeFile(LEADS_FILE, JSON.stringify(filtered, null, 2), "utf-8");
+  return true;
+}
