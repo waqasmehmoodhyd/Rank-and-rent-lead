@@ -351,6 +351,10 @@ export const locationsData: LocationData[] = [
       "Star neighborhoods near the Boise River and State Street corridor face winter freeze bursts in garage/exterior walls and high crawlspace humidity.",
     faqs: [
       {
+        q: "Flooded garage in Star, ID — what should I do first?",
+        a: "First, avoid stepping into standing water near garage outlets or water heaters. Shut off your main water valve or garage appliance line, open the garage door for ventilation, take photos for insurance, and submit your 83669 ZIP code for rapid extraction before water wicks into interior drywall.",
+      },
+      {
         q: "Are Star, ID (83669) subdivisions covered for same-day matching?",
         a: "Yes. Heron River, Riverstone, and all 83669 neighborhoods are matched directly with local restoration pros.",
       },
@@ -388,6 +392,10 @@ export const locationsData: LocationData[] = [
     uniqueRiskSummary:
       "Nampa properties span historic downtown plumbing, irrigation-adjacent foundations near Lake Lowell, and newer Canyon County subdivisions.",
     faqs: [
+      {
+        q: "How do I find and fix water in a crawl space in Nampa, ID?",
+        a: "Check for standing water on top of the vapor barrier, damp fiberglass insulation, or elevated irrigation canal groundwater. A Nampa specialist uses thermal imaging to trace whether the source is a leaking supply line or seasonal seepage, then extracts water and installs LGR dehumidification.",
+      },
       {
         q: "Do you cover all three Nampa ZIP codes (83651, 83686, 83687)?",
         a: "Yes. From Lake Lowell to Garrity and Downtown Nampa, your request routes directly to local Canyon County specialists.",
@@ -464,6 +472,10 @@ export const locationsData: LocationData[] = [
     uniqueRiskSummary:
       "Middleton homes along the Boise River and rural Canyon County lots face well/pressure-tank ruptures, crawlspace seepage, and winter pipe bursts.",
     faqs: [
+      {
+        q: "How can I find a hidden water leak in a wall in Middleton, ID?",
+        a: "Watch for warm or soft drywall spots, bubbling paint, musty odors, or a spinning water meter when all faucets are off. Matched Middleton specialists use non-invasive infrared thermal cameras to pinpoint wall leaks without tearing out dry sheetrock.",
+      },
       {
         q: "Do Boise & Canyon County crews service Middleton (83644)?",
         a: "Yes. Middleton is fully covered by our Treasure Valley specialist network with free initial estimates.",

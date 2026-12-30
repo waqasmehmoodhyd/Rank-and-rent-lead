@@ -6,6 +6,7 @@ export interface BlogPost {
   readTime: string;
   targetKeyword: string;
   relatedServiceSlug: string;
+  faqs?: { q: string; a: string }[];
   sections: { heading: string; body: string }[];
 }
 
@@ -116,13 +117,23 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "leaking-ceiling-water-damage-boise-guide",
-    title: "Leaking Ceiling in Boise? How to Stop Water Damage Before Drywall Collapses",
+    title: "Ceiling Water Damage in Boise, ID: What to Do & Repair Guide",
     excerpt:
-      "Step-by-step emergency actions for a leaking ceiling from roof snowmelt, upstairs plumbing, or AC condensate in Boise, ID—plus ceiling water damage repair options.",
+      "Ceiling water damage — what to do first in Boise, ID: stop roof snowmelt, upstairs leaks, or AC condensate before wet drywall collapses.",
     publishedAt: "2026-12-18",
     readTime: "4 min read",
-    targetKeyword: "leaking ceiling water damage boise",
+    targetKeyword: "ceiling water damage what to do boise id",
     relatedServiceSlug: "emergency-water-extraction",
+    faqs: [
+      {
+        q: "Ceiling water damage — what should I do first in Boise, ID?",
+        a: "Shut off electricity to overhead lights/fans at the breaker, place a bucket under the drip, move furniture out of the room, and if the ceiling drywall is bulging with trapped water, have a specialist safely drain and dry it before it collapses.",
+      },
+      {
+        q: "How much does ceiling water damage repair cost in Boise?",
+        a: "Minor ceiling drying and stain sealing can cost $600–$1,500, while sagging drywall removal, insulation replacement, and structural drying typically range from $1,500–$3,500+ (often covered by insurance for sudden leaks).",
+      },
+    ],
     sections: [
       {
         heading: "Immediate Safety Steps for a Leaking Ceiling",
@@ -291,6 +302,96 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Checking Your Idaho Water & Sewer Backup Endorsement",
         body: "Standard policies often require a specific Water/Sewer Backup endorsement. Matched Boise restoration pros document Category 3 sanitation steps and disposal logs clearly for your adjuster.",
+      },
+    ],
+  },
+  {
+    slug: "who-is-responsible-for-sewage-backup-boise-id",
+    title: "Who Is Responsible for a Sewage Backup in Boise, ID? (Homeowner vs. City)",
+    excerpt:
+      "Clear breakdown of private sewer lateral vs. City of Boise main line responsibility, plus emergency Category 3 cleanup & insurance steps.",
+    publishedAt: "2026-12-30",
+    readTime: "4 min read",
+    targetKeyword: "who is responsible for sewage backup boise id",
+    relatedServiceSlug: "sewage-backup-cleanup",
+    faqs: [
+      {
+        q: "Who is responsible for a sewage backup in Boise, ID?",
+        a: "In Boise, Garden City, and Meridian, the property owner is generally responsible for the private sewer lateral running from the home to the municipal main line. If the blockage is in the city main sewer, Boise Public Works (or your local sewer district) handles the main line.",
+      },
+      {
+        q: "What should I do first during a Boise sewage backup?",
+        a: "Stop running all toilets, sinks, and washing machines immediately, keep family and pets away from contaminated water, call your local sewer authority to check the main line, and request certified Category 3 sewage cleanup.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Homeowner Lateral vs. City of Boise Sewer Main",
+        body: "Most residential backups happen inside the homeowner's lateral line due to tree roots, grease buildup, or aging clay pipes. However, if multiple neighbors are backing up simultaneously, the blockage may be in the municipal main.",
+      },
+      {
+        heading: "Documenting Sewage Damage for Idaho Insurance Claims",
+        body: "Standard homeowners policies often exclude sewer backups unless you carry a Water/Sewer Backup endorsement. Take photos before cleanup and have an IICRC-aligned specialist log sanitization and affected materials.",
+      },
+    ],
+  },
+  {
+    slug: "water-damage-hardwood-floors-signs-boise-id",
+    title: "Water Damage in Hardwood Floors: 6 Early Signs in Boise, ID Homes",
+    excerpt:
+      "Spot cupping, crowning, dark seam stains, and subfloor moisture early—and learn how rescue mats save Boise hardwood floors.",
+    publishedAt: "2026-12-30",
+    readTime: "4 min read",
+    targetKeyword: "water damage hardwood floors signs boise id",
+    relatedServiceSlug: "hardwood-floor-water-damage",
+    faqs: [
+      {
+        q: "What are the earliest signs of water damage in hardwood floors?",
+        a: "Look for cupping (plank edges higher than the center), crowning, dark water stains along board seams, soft or bouncy spots near dishwashers/refrigerators, and peeling polyurethane finish.",
+      },
+      {
+        q: "Can cupped hardwood floors in Boise flatten back out?",
+        a: "Yes—if water extraction and negative-pressure rescue mat drying begin within 24–48 hours, solid oak and maple floors frequently return to normal moisture targets without replacement.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Cupping vs. Crowning: What Your Boise Floor Is Telling You",
+        body: "Cupping happens when the bottom of the wood plank is wetter than the top—often from a slow dishwasher leak or damp crawlspace below. Crowning occurs when the top swells faster or is sanded too early before subfloor moisture dries.",
+      },
+      {
+        heading: "How Rescue Mats Dry Subfloors Without Tear-Out",
+        body: "Matched Boise specialists use thermal moisture meters and suction rescue mats to pull trapped water through floor seams, saving thousands in replacement costs.",
+      },
+    ],
+  },
+  {
+    slug: "ice-dams-frozen-pipes-and-ac-mold-boise-idaho",
+    title: "Ice Dams, Frozen Pipes & AC Mold in Boise, ID: Homeowner Prevention FAQ",
+    excerpt:
+      "Answers to common Treasure Valley seasonal moisture questions—from winter ice-dam ceiling leaks to summer air conditioner mold.",
+    publishedAt: "2026-12-30",
+    readTime: "4 min read",
+    targetKeyword: "ice dams frozen pipes idaho",
+    relatedServiceSlug: "burst-pipe-flood-cleanup",
+    faqs: [
+      {
+        q: "Do Idaho homeowners policies cover ice dam water damage?",
+        a: "Many policies cover sudden interior ceiling or wall water damage caused by an ice dam, even if they don't cover removing the ice dam itself. Document roof and ceiling staining immediately.",
+      },
+      {
+        q: "Can an air conditioner cause mold in Boise homes?",
+        a: "Yes. Clogged AC condensate drain lines or overflowing attic drain pans drip into drywall and duct closets, triggering mold growth in 24–48 hours if not dried properly.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Winter Ice Dams & Frozen Exterior Pipes in Idaho",
+        body: "Warm attic air melting roof snow that refreezes at cold eaves forces water under shingles and into Boise ceilings. Improving attic insulation and clearing clogged gutters prevents costly winter leaks.",
+      },
+      {
+        heading: "Summer AC Condensate Leaks & Hidden Mold",
+        body: "During 95°F+ Boise summers, clogged HVAC condensate lines frequently overflow inside utility closets. Annual drain-line flushing and smart water sensors stop hidden mold before it spreads.",
       },
     ],
   },

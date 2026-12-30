@@ -9,6 +9,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { LeadCaptureForm } from "@/components/LeadCaptureForm";
 import { EeatAuthorityBox } from "@/components/EeatAuthorityBox";
+import { FaqAccordion } from "@/components/FaqAccordion";
 
 export function generateStaticParams() {
   return blogPosts.map((p) => ({ slug: p.slug }));
@@ -56,12 +57,34 @@ export default async function BlogDetailPage({
     },
   };
 
+  const faqSchema =
+    post.faqs && post.faqs.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: post.faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: f.a,
+            },
+          })),
+        }
+      : null;
+
   return (
     <div className="flex min-h-screen flex-col">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <SiteHeader />
 
       <main className="flex-1 bg-slate-50 py-10">
@@ -87,6 +110,15 @@ export default async function BlogDetailPage({
               </p>
 
               <div className="mt-6 space-y-6 border-t border-slate-100 pt-6">
+                {post.faqs && post.faqs.length > 0 && (
+                  <div className="rounded-2xl border border-amber-200 bg-amber-50/40 p-5">
+                    <div className="mb-3 text-xs font-extrabold uppercase tracking-wider text-[#012348]">
+                      Quick Answers (FAQ)
+                    </div>
+                    <FaqAccordion faqs={post.faqs} />
+                  </div>
+                )}
+
                 <div className="rounded-2xl bg-slate-50 p-4">
                   <div className="text-xs font-extrabold uppercase tracking-wider text-[#012348]">
                     Table of Contents

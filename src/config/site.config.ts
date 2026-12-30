@@ -275,6 +275,10 @@ export const siteConfig: SiteConfig = {
       ],
       faq: [
         {
+          q: "Who is responsible for a sewage backup in Boise, ID (Homeowner vs. City)?",
+          a: "In Boise, Garden City, and Meridian, the homeowner is typically responsible for the private sewer lateral line running from the house to the city main at the property line or street tap. If a blockage occurs in the city main sewer line, contact Boise Public Works (or your local utility) immediately to verify municipal responsibility and document it for insurance.",
+        },
+        {
           q: "Is sewage backup safe to clean up myself?",
           a: "No. Category 3 black water contains bacteria, viruses, and parasites that aerosolize quickly. Professional containment and PPE are essential.",
         },
@@ -340,6 +344,10 @@ export const siteConfig: SiteConfig = {
         "Daily moisture logs for homeowner & insurance verification",
       ],
       faq: [
+        {
+          q: "What are the signs of water damage in hardwood floors in Boise, ID?",
+          a: "Early signs of hardwood water damage include cupping (edges higher than the center), crowning, dark moisture staining around seams, soft or bouncy planks, and peeling finish. Thermal moisture meters confirm hidden subfloor water before buckling becomes permanent.",
+        },
         {
           q: "Can cupped hardwood floors in Boise be saved without replacing them?",
           a: "Yes—when extraction and rescue-mat drying begin within 24 to 48 hours, many solid hardwood floors flatten back out as subfloor moisture returns to normal.",
