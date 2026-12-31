@@ -22,6 +22,11 @@ const AUTHORITY_LINKS = [
     url: "https://doi.idaho.gov/",
     desc: "Consumer guidance on Idaho homeowners claims and contractor rights.",
   },
+  {
+    label: "Idaho DOPL Contractor Registration",
+    url: "https://dopl.idaho.gov/con/",
+    desc: "Verify active Idaho contractor registration and consumer protections.",
+  },
 ];
 
 export function EeatAuthorityBox() {

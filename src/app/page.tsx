@@ -93,11 +93,30 @@ export default function HomePage() {
     "@type": "LocalBusiness",
     name: siteConfig.brand.name,
     description: siteConfig.niche.emergencySubheadline,
-    url: `https://${siteConfig.brand.domain}`,
-    areaServed: {
-      "@type": "City",
-      name: `${siteConfig.location.city}, ${siteConfig.location.state}`,
-    },
+    url: `https://${siteConfig.brand.domain}/`,
+    email: "contact@dryboise.com",
+    sameAs: [
+      "https://about.me/dryboise",
+      "https://www.crunchbase.com/organization/dryboise",
+    ],
+    knowsAbout: [
+      "Water Damage Restoration",
+      "Emergency Water Extraction",
+      "IICRC S500 Structural Drying",
+      "Mold Remediation and Prevention",
+      "Xactimate Insurance Documentation",
+    ],
+    areaServed: [
+      { "@type": "City", name: "Boise, ID" },
+      { "@type": "City", name: "Meridian, ID" },
+      { "@type": "City", name: "Eagle, ID" },
+      { "@type": "City", name: "Nampa, ID" },
+      { "@type": "City", name: "Caldwell, ID" },
+      { "@type": "City", name: "Garden City, ID" },
+      { "@type": "City", name: "Kuna, ID" },
+      { "@type": "City", name: "Star, ID" },
+      { "@type": "City", name: "Middleton, ID" },
+    ],
   };
 
   const faqSchema = {
